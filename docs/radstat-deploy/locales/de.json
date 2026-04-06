@@ -1,0 +1,200 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "app": "Berichtsgenerator",
+    "demo": "Demo",
+    "settings": "Einstellungen",
+    "admin": "Admin",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "profile": "Profil"
+  },
+  "landing": {
+    "hero": {
+      "title": "KI-gestützte Radiologie-Berichterstattung",
+      "subtitle": "Generieren Sie professionelle Radiologie-Berichte in Sekunden mit KI-unterstützter Diktation und intelligenten Vorlagen",
+      "ctaPrimary": "Kostenlos testen",
+      "ctaSecondary": "Demo ansehen"
+    },
+    "stats": {
+      "hospitals": "500+ Kliniken",
+      "reports": "2,5M+ Berichte",
+      "accuracy": "99,2% Genauigkeit",
+      "timeSaved": "75% Zeitersparnis"
+    },
+    "features": {
+      "title": "Leistungsstarke Funktionen",
+      "voice": {
+        "title": "Sprachdiktat",
+        "description": "Natürliche Sprachverarbeitung wandelt Ihre Sprache sofort in strukturierte Berichte um"
+      },
+      "templates": {
+        "title": "Intelligente Vorlagen",
+        "description": "Über 20 professionelle Vorlagen für CT, MRT, Röntgen, Ultraschall und mehr"
+      },
+      "ai": {
+        "title": "KI-gestützt",
+        "description": "Machine-Learning-Algorithmen sorgen für konsistente, genaue Berichterstattung"
+      }
+    },
+    "workflow": {
+      "title": "So funktioniert es",
+      "step1": {
+        "title": "Vorlage wählen",
+        "description": "Wählen Sie aus über 20 spezialisierten Radiologie-Vorlagen"
+      },
+      "step2": {
+        "title": "Befunde eingeben",
+        "description": "Verwenden Sie Sprachdiktat oder tippen Sie Ihre Beobachtungen"
+      },
+      "step3": {
+        "title": "KI-Verbesserung",
+        "description": "Die KI strukturiert und formatiert Ihren Bericht automatisch"
+      },
+      "step4": {
+        "title": "Bericht exportieren",
+        "description": "Herunterladen, kopieren oder in Ihr PACS-System integrieren"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Alle Rechte vorbehalten.",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen",
+      "contact": "Kontakt"
+    }
+  },
+  "app": {
+    "title": "Berichtsgenerator",
+    "templates": {
+      "title": "Vorlagen",
+      "search": "Vorlagen suchen...",
+      "categories": {
+        "ct": "CT-Scans",
+        "mri": "MRT",
+        "xray": "Röntgen",
+        "ultrasound": "Ultraschall",
+        "nuclear": "Nuklearmedizin",
+        "mammography": "Mammographie"
+      }
+    },
+    "input": {
+      "title": "Befunde",
+      "patientInfo": "Patienteninformation",
+      "patientName": "Patientenname",
+      "patientId": "Patienten-ID",
+      "dob": "Geburtsdatum",
+      "examDate": "Untersuchungsdatum",
+      "referringPhysician": "Überweisender Arzt",
+      "technique": "Technik",
+      "comparison": "Vergleich",
+      "findings": "Befunde",
+      "impression": "Beurteilung",
+      "macros": "Makros",
+      "voiceDictation": "Sprachdiktat",
+      "startRecording": "Aufnahme starten",
+      "stopRecording": "Aufnahme stoppen",
+      "listening": "Hört zu...",
+      "placeholder": "Geben Sie Ihre Befunde ein oder verwenden Sie Sprachdiktat..."
+    },
+    "output": {
+      "title": "Bericht",
+      "preview": "Vorschau",
+      "generate": "Bericht generieren",
+      "copy": "In Zwischenablage kopieren",
+      "download": "PDF herunterladen",
+      "print": "Drucken",
+      "save": "Bericht speichern"
+    }
+  },
+  "demo": {
+    "title": "Interaktive Demo",
+    "subtitle": "Testen Sie RadStat mit Beispielfällen",
+    "selectCase": "Fall auswählen",
+    "aiAnalysis": "KI-Analyse",
+    "generatedReport": "Generierter Bericht",
+    "tryIt": "Diesen Fall testen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "profile": {
+      "title": "Profil",
+      "name": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "username": "Benutzername",
+      "hospital": "Krankenhaus/Institution",
+      "specialty": "Fachgebiet",
+      "license": "Lizenznummer",
+      "save": "Änderungen speichern"
+    },
+    "security": {
+      "title": "Sicherheit",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort",
+      "confirmPassword": "Passwort bestätigen",
+      "changePassword": "Passwort ändern",
+      "twoFactor": "Zwei-Faktor-Authentifizierung",
+      "twoFactorDesc": "Eine zusätzliche Sicherheitsebene hinzufügen",
+      "enable": "Aktivieren",
+      "disable": "Deaktivieren"
+    },
+    "preferences": {
+      "title": "Präferenzen",
+      "language": "Sprache",
+      "theme": "Design",
+      "notifications": "Benachrichtigungen",
+      "emailNotifications": "E-Mail-Benachrichtigungen",
+      "reportReady": "Bericht fertig",
+      "systemUpdates": "System-Updates"
+    }
+  },
+  "admin": {
+    "title": "Admin-Panel",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalUsers": "Gesamtnutzer",
+      "totalReports": "Gesamtberichte",
+      "activeToday": "Heute aktiv",
+      "systemStatus": "Systemstatus"
+    },
+    "users": {
+      "title": "Benutzer",
+      "search": "Benutzer suchen...",
+      "name": "Name",
+      "email": "E-Mail",
+      "role": "Rolle",
+      "status": "Status",
+      "actions": "Aktionen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "addUser": "Benutzer hinzufügen"
+    },
+    "reports": {
+      "title": "Berichtsverlauf",
+      "search": "Berichte suchen...",
+      "date": "Datum",
+      "patient": "Patient",
+      "type": "Typ",
+      "radiologist": "Radiologe",
+      "status": "Status"
+    }
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "submit": "Absenden",
+    "close": "Schließen",
+    "success": "Erfolg",
+    "error": "Fehler",
+    "warning": "Warnung",
+    "info": "Info"
+  }
+}

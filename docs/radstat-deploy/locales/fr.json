@@ -1,0 +1,200 @@
+: {
+  "nav": {
+    "home": "Accueil",
+    "app": "Générateur de Rapports",
+    "demo": "Démo",
+    "settings": "Paramètres",
+    "admin": "Admin",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "profile": "Profil"
+  },
+  "landing": {
+    "hero": {
+      "title": "Rapports de Radiologie avec IA",
+      "subtitle": "Générez des rapports de radiologie professionnels en quelques secondes avec dictée assistée par IA et modèles intelligents",
+      "ctaPrimary": "Essai Gratuit",
+      "ctaSecondary": "Voir la Démo"
+    },
+    "stats": {
+      "hospitals": "500+ Hôpitaux",
+      "reports": "2,5M+ Rapports",
+      "accuracy": "99,2% Précision",
+      "timeSaved": "75% Temps Économisé"
+    },
+    "features": {
+      "title": "Fonctionnalités Puissantes",
+      "voice": {
+        "title": "Dictée Vocale",
+        "description": "Le traitement du langage naturel convertit votre voix en rapports structurés instantanément"
+      },
+      "templates": {
+        "title": "Modèles Intelligents",
+        "description": "Plus de 20 modèles professionnels pour CT, IRM, Rayons X, Échographie et plus"
+      },
+      "ai": {
+        "title": "Propulsé par IA",
+        "description": "Les algorithmes d'apprentissage automatique assurent un reporting cohérent et précis"
+      }
+    },
+    "workflow": {
+      "title": "Comment ça Marche",
+      "step1": {
+        "title": "Sélectionner le Modèle",
+        "description": "Choisissez parmi plus de 20 modèles de radiologie spécialisés"
+      },
+      "step2": {
+        "title": "Saisir les Résultats",
+        "description": "Utilisez la dictée vocale ou tapez vos observations"
+      },
+      "step3": {
+        "title": "Amélioration IA",
+        "description": "L'IA structure et formate automatiquement votre rapport"
+      },
+      "step4": {
+        "title": "Exporter le Rapport",
+        "description": "Téléchargez, copiez ou intégrez avec votre système PACS"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Tous droits réservés.",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'Utilisation",
+      "contact": "Contact"
+    }
+  },
+  "app": {
+    "title": "Générateur de Rapports",
+    "templates": {
+      "title": "Modèles",
+      "search": "Rechercher des modèles...",
+      "categories": {
+        "ct": "Scans CT",
+        "mri": "IRM",
+        "xray": "Rayons X",
+        "ultrasound": "Échographie",
+        "nuclear": "Médecine Nucléaire",
+        "mammography": "Mammographie"
+      }
+    },
+    "input": {
+      "title": "Résultats",
+      "patientInfo": "Informations Patient",
+      "patientName": "Nom du Patient",
+      "patientId": "ID Patient",
+      "dob": "Date de Naissance",
+      "examDate": "Date d'Examen",
+      "referringPhysician": "Médecin Référent",
+      "technique": "Technique",
+      "comparison": "Comparaison",
+      "findings": "Résultats",
+      "impression": "Impression",
+      "macros": "Macros",
+      "voiceDictation": "Dictée Vocale",
+      "startRecording": "Démarrer l'Enregistrement",
+      "stopRecording": "Arrêter l'Enregistrement",
+      "listening": "Écoute...",
+      "placeholder": "Entrez vos résultats ou utilisez la dictée vocale..."
+    },
+    "output": {
+      "title": "Rapport",
+      "preview": "Aperçu",
+      "generate": "Générer le Rapport",
+      "copy": "Copier dans le Presse-papiers",
+      "download": "Télécharger PDF",
+      "print": "Imprimer",
+      "save": "Sauvegarder le Rapport"
+    }
+  },
+  "demo": {
+    "title": "Démo Interactive",
+    "subtitle": "Essayez RadStat avec des cas d'exemple",
+    "selectCase": "Sélectionner un Cas",
+    "aiAnalysis": "Analyse IA",
+    "generatedReport": "Rapport Généré",
+    "tryIt": "Essayer ce Cas"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "profile": {
+      "title": "Profil",
+      "name": "Nom Complet",
+      "email": "Adresse Email",
+      "username": "Nom d'Utilisateur",
+      "hospital": "Hôpital/Institution",
+      "specialty": "Spécialité",
+      "license": "Numéro de Licence",
+      "save": "Sauvegarder les Modifications"
+    },
+    "security": {
+      "title": "Sécurité",
+      "currentPassword": "Mot de Passe Actuel",
+      "newPassword": "Nouveau Mot de Passe",
+      "confirmPassword": "Confirmer le Mot de Passe",
+      "changePassword": "Changer le Mot de Passe",
+      "twoFactor": "Authentification à Deux Facteurs",
+      "twoFactorDesc": "Ajouter une couche de sécurité supplémentaire",
+      "enable": "Activer",
+      "disable": "Désactiver"
+    },
+    "preferences": {
+      "title": "Préférences",
+      "language": "Langue",
+      "theme": "Thème",
+      "notifications": "Notifications",
+      "emailNotifications": "Notifications Email",
+      "reportReady": "Rapport Prêt",
+      "systemUpdates": "Mises à Jour Système"
+    }
+  },
+  "admin": {
+    "title": "Panneau Admin",
+    "dashboard": {
+      "title": "Tableau de Bord",
+      "totalUsers": "Utilisateurs Totaux",
+      "totalReports": "Rapports Totaux",
+      "activeToday": "Actifs Aujourd'hui",
+      "systemStatus": "État du Système"
+    },
+    "users": {
+      "title": "Utilisateurs",
+      "search": "Rechercher des utilisateurs...",
+      "name": "Nom",
+      "email": "Email",
+      "role": "Rôle",
+      "status": "Statut",
+      "actions": "Actions",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "addUser": "Ajouter un Utilisateur"
+    },
+    "reports": {
+      "title": "Historique des Rapports",
+      "search": "Rechercher des rapports...",
+      "date": "Date",
+      "patient": "Patient",
+      "type": "Type",
+      "radiologist": "Radiologue",
+      "status": "Statut"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre",
+    "close": "Fermer",
+    "success": "Succès",
+    "error": "Erreur",
+    "warning": "Avertissement",
+    "info": "Info"
+  }
+}

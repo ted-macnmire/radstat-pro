@@ -1,0 +1,200 @@
+{
+  "nav": {
+    "home": "Home",
+    "app": "Report Generator",
+    "demo": "Demo",
+    "settings": "Settings",
+    "admin": "Admin",
+    "login": "Login",
+    "logout": "Logout",
+    "profile": "Profile"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-Powered Radiology Reporting",
+      "subtitle": "Generate professional radiology reports in seconds with AI-assisted dictation and smart templates",
+      "ctaPrimary": "Start Free Trial",
+      "ctaSecondary": "View Demo"
+    },
+    "stats": {
+      "hospitals": "500+ Hospitals",
+      "reports": "2.5M+ Reports",
+      "accuracy": "99.2% Accuracy",
+      "timeSaved": "75% Time Saved"
+    },
+    "features": {
+      "title": "Powerful Features",
+      "voice": {
+        "title": "Voice Dictation",
+        "description": "Natural language processing converts your speech into structured reports instantly"
+      },
+      "templates": {
+        "title": "Smart Templates",
+        "description": "20+ professional templates for CT, MRI, X-Ray, Ultrasound and more"
+      },
+      "ai": {
+        "title": "AI-Powered",
+        "description": "Machine learning algorithms ensure consistent, accurate reporting every time"
+      }
+    },
+    "workflow": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Select Template",
+        "description": "Choose from 20+ specialized radiology templates"
+      },
+      "step2": {
+        "title": "Input Findings",
+        "description": "Use voice dictation or type your observations"
+      },
+      "step3": {
+        "title": "AI Enhancement",
+        "description": "AI structures and formats your report automatically"
+      },
+      "step4": {
+        "title": "Export Report",
+        "description": "Download, copy, or integrate with your PACS system"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact"
+    }
+  },
+  "app": {
+    "title": "Report Generator",
+    "templates": {
+      "title": "Templates",
+      "search": "Search templates...",
+      "categories": {
+        "ct": "CT Scans",
+        "mri": "MRI",
+        "xray": "X-Ray",
+        "ultrasound": "Ultrasound",
+        "nuclear": "Nuclear Medicine",
+        "mammography": "Mammography"
+      }
+    },
+    "input": {
+      "title": "Findings",
+      "patientInfo": "Patient Information",
+      "patientName": "Patient Name",
+      "patientId": "Patient ID",
+      "dob": "Date of Birth",
+      "examDate": "Exam Date",
+      "referringPhysician": "Referring Physician",
+      "technique": "Technique",
+      "comparison": "Comparison",
+      "findings": "Findings",
+      "impression": "Impression",
+      "macros": "Macros",
+      "voiceDictation": "Voice Dictation",
+      "startRecording": "Start Recording",
+      "stopRecording": "Stop Recording",
+      "listening": "Listening...",
+      "placeholder": "Enter your findings here or use voice dictation..."
+    },
+    "output": {
+      "title": "Report",
+      "preview": "Preview",
+      "generate": "Generate Report",
+      "copy": "Copy to Clipboard",
+      "download": "Download PDF",
+      "print": "Print",
+      "save": "Save Report"
+    }
+  },
+  "demo": {
+    "title": "Interactive Demo",
+    "subtitle": "Try RadStat with sample cases",
+    "selectCase": "Select a Case",
+    "aiAnalysis": "AI Analysis",
+    "generatedReport": "Generated Report",
+    "tryIt": "Try This Case"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": {
+      "title": "Profile",
+      "name": "Full Name",
+      "email": "Email Address",
+      "username": "Username",
+      "hospital": "Hospital/Institution",
+      "specialty": "Specialty",
+      "license": "License Number",
+      "save": "Save Changes"
+    },
+    "security": {
+      "title": "Security",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password",
+      "changePassword": "Change Password",
+      "twoFactor": "Two-Factor Authentication",
+      "twoFactorDesc": "Add an extra layer of security",
+      "enable": "Enable",
+      "disable": "Disable"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "language": "Language",
+      "theme": "Theme",
+      "notifications": "Notifications",
+      "emailNotifications": "Email Notifications",
+      "reportReady": "Report Ready",
+      "systemUpdates": "System Updates"
+    }
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalUsers": "Total Users",
+      "totalReports": "Total Reports",
+      "activeToday": "Active Today",
+      "systemStatus": "System Status"
+    },
+    "users": {
+      "title": "Users",
+      "search": "Search users...",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "addUser": "Add User"
+    },
+    "reports": {
+      "title": "Reports History",
+      "search": "Search reports...",
+      "date": "Date",
+      "patient": "Patient",
+      "type": "Type",
+      "radiologist": "Radiologist",
+      "status": "Status"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "close": "Close",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info"
+  }
+}
