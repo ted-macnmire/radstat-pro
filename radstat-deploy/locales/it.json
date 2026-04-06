@@ -1,0 +1,200 @@
+{
+  "nav": {
+    "home": "Home",
+    "app": "Generatore Rapporti",
+    "demo": "Demo",
+    "settings": "Impostazioni",
+    "admin": "Admin",
+    "login": "Accedi",
+    "logout": "Esci",
+    "profile": "Profilo"
+  },
+  "landing": {
+    "hero": {
+      "title": "Radiologia con Intelligenza Artificiale",
+      "subtitle": "Genera rapporti radiologici professionali in pochi secondi con dettatura assistita da IA e modelli intelligenti",
+      "ctaPrimary": "Inizia Prova Gratuita",
+      "ctaSecondary": "Vedi Demo"
+    },
+    "stats": {
+      "hospitals": "500+ Ospedali",
+      "reports": "2,5M+ Rapporti",
+      "accuracy": "99,2% Precisione",
+      "timeSaved": "75% Tempo Risparmiato"
+    },
+    "features": {
+      "title": "Funzionalità Potenti",
+      "voice": {
+        "title": "Dettatura Vocale",
+        "description": "L'elaborazione del linguaggio naturale converte la tua voce in rapporti strutturati istantaneamente"
+      },
+      "templates": {
+        "title": "Modelli Intelligenti",
+        "description": "Oltre 20 modelli professionali per TC, RM, Raggi X, Ultrasuoni e altro"
+      },
+      "ai": {
+        "title": "Basato su IA",
+        "description": "Gli algoritmi di machine learning garantiscono una reportistica coerente e accurata"
+      }
+    },
+    "workflow": {
+      "title": "Come Funziona",
+      "step1": {
+        "title": "Seleziona Modello",
+        "description": "Scegli tra oltre 20 modelli radiologici specializzati"
+      },
+      "step2": {
+        "title": "Inserisci Risultati",
+        "description": "Usa la dettatura vocale o digita le tue osservazioni"
+      },
+      "step3": {
+        "title": "Miglioramento IA",
+        "description": "L'IA struttura e formatta automaticamente il tuo rapporto"
+      },
+      "step4": {
+        "title": "Esporta Rapporto",
+        "description": "Scarica, copia o integra con il tuo sistema PACS"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Tutti i diritti riservati.",
+      "privacy": "Privacy",
+      "terms": "Termini di Servizio",
+      "contact": "Contatto"
+    }
+  },
+  "app": {
+    "title": "Generatore Rapporti",
+    "templates": {
+      "title": "Modelli",
+      "search": "Cerca modelli...",
+      "categories": {
+        "ct": "Scansioni TC",
+        "mri": "RM",
+        "xray": "Raggi X",
+        "ultrasound": "Ultrasuoni",
+        "nuclear": "Medicina Nucleare",
+        "mammography": "Mammografia"
+      }
+    },
+    "input": {
+      "title": "Risultati",
+      "patientInfo": "Informazioni Paziente",
+      "patientName": "Nome Paziente",
+      "patientId": "ID Paziente",
+      "dob": "Data di Nascita",
+      "examDate": "Data Esame",
+      "referringPhysician": "Medico Referente",
+      "technique": "Tecnica",
+      "comparison": "Confronto",
+      "findings": "Risultati",
+      "impression": "Impressione",
+      "macros": "Macro",
+      "voiceDictation": "Dettatura Vocale",
+      "startRecording": "Inizia Registrazione",
+      "stopRecording": "Ferma Registrazione",
+      "listening": "In ascolto...",
+      "placeholder": "Inserisci i tuoi risultati o usa la dettatura vocale..."
+    },
+    "output": {
+      "title": "Rapporto",
+      "preview": "Anteprima",
+      "generate": "Genera Rapporto",
+      "copy": "Copia negli Appunti",
+      "download": "Scarica PDF",
+      "print": "Stampa",
+      "save": "Salva Rapporto"
+    }
+  },
+  "demo": {
+    "title": "Demo Interattiva",
+    "subtitle": "Prova RadStat con casi di esempio",
+    "selectCase": "Seleziona un Caso",
+    "aiAnalysis": "Analisi IA",
+    "generatedReport": "Rapporto Generato",
+    "tryIt": "Prova questo Caso"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "profile": {
+      "title": "Profilo",
+      "name": "Nome Completo",
+      "email": "Indirizzo Email",
+      "username": "Nome Utente",
+      "hospital": "Ospedale/Istituzione",
+      "specialty": "Specialità",
+      "license": "Numero Licenza",
+      "save": "Salva Modifiche"
+    },
+    "security": {
+      "title": "Sicurezza",
+      "currentPassword": "Password Attuale",
+      "newPassword": "Nuova Password",
+      "confirmPassword": "Conferma Password",
+      "changePassword": "Cambia Password",
+      "twoFactor": "Autenticazione a Due Fattori",
+      "twoFactorDesc": "Aggiungi un ulteriore livello di sicurezza",
+      "enable": "Abilita",
+      "disable": "Disabilita"
+    },
+    "preferences": {
+      "title": "Preferenze",
+      "language": "Lingua",
+      "theme": "Tema",
+      "notifications": "Notifiche",
+      "emailNotifications": "Notifiche Email",
+      "reportReady": "Rapporto Pronto",
+      "systemUpdates": "Aggiornamenti Sistema"
+    }
+  },
+  "admin": {
+    "title": "Pannello Admin",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalUsers": "Utenti Totali",
+      "totalReports": "Rapporti Totali",
+      "activeToday": "Attivi Oggi",
+      "systemStatus": "Stato Sistema"
+    },
+    "users": {
+      "title": "Utenti",
+      "search": "Cerca utenti...",
+      "name": "Nome",
+      "email": "Email",
+      "role": "Ruolo",
+      "status": "Stato",
+      "actions": "Azioni",
+      "edit": "Modifica",
+      "delete": "Elimina",
+      "addUser": "Aggiungi Utente"
+    },
+    "reports": {
+      "title": "Cronologia Rapporti",
+      "search": "Cerca rapporti...",
+      "date": "Data",
+      "patient": "Paziente",
+      "type": "Tipo",
+      "radiologist": "Radiologo",
+      "status": "Stato"
+    }
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "create": "Crea",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "sort": "Ordina",
+    "next": "Avanti",
+    "previous": "Indietro",
+    "submit": "Invia",
+    "close": "Chiudi",
+    "success": "Successo",
+    "error": "Errore",
+    "warning": "Avviso",
+    "info": "Info"
+  }
+}

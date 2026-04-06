@@ -1,0 +1,200 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "app": "Generator Laporan",
+    "demo": "Demo",
+    "settings": "Pengaturan",
+    "admin": "Admin",
+    "login": "Masuk",
+    "logout": "Keluar",
+    "profile": "Profil"
+  },
+  "landing": {
+    "hero": {
+      "title": "Pelaporan Radiologi Bertenaga AI",
+      "subtitle": "Hasilkan laporan radiologi profesional dalam hitungan detik dengan dikte suara yang didukung AI dan template cerdas",
+      "ctaPrimary": "Mulai Uji Coba Gratis",
+      "ctaSecondary": "Lihat Demo"
+    },
+    "stats": {
+      "hospitals": "500+ Rumah Sakit",
+      "reports": "2,5J+ Laporan",
+      "accuracy": "99,2% Akurasi",
+      "timeSaved": "75% Hemat Waktu"
+    },
+    "features": {
+      "title": "Fitur Canggih",
+      "voice": {
+        "title": "Dikte Suara",
+        "description": "Pemrosesan bahasa alami mengubah ucapan Anda menjadi laporan terstruktur secara instan"
+      },
+      "templates": {
+        "title": "Template Cerdas",
+        "description": "Lebih dari 20 template profesional untuk CT, MRI, Rontgen, Ultrasound, dan lainnya"
+      },
+      "ai": {
+        "title": "Didukung AI",
+        "description": "Algoritma pembelajaran mesin memastikan pelaporan yang konsisten dan akurat"
+      }
+    },
+    "workflow": {
+      "title": "Cara Kerja",
+      "step1": {
+        "title": "Pilih Template",
+        "description": "Pilih dari lebih dari 20 template radiologi yang terspesialisasi"
+      },
+      "step2": {
+        "title": "Masukkan Temuan",
+        "description": "Gunakan dikte suara atau ketik observasi Anda"
+      },
+      "step3": {
+        "title": "Peningkatan AI",
+        "description": "AI secara otomatis menyusun dan memformat laporan Anda"
+      },
+      "step4": {
+        "title": "Ekspor Laporan",
+        "description": "Unduh, salin, atau integrasikan dengan sistem PACS Anda"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Hak cipta dilindungi.",
+      "privacy": "Kebijakan Privasi",
+      "terms": "Syarat Layanan",
+      "contact": "Kontak"
+    }
+  },
+  "app": {
+    "title": "Generator Laporan",
+    "templates": {
+      "title": "Template",
+      "search": "Cari template...",
+      "categories": {
+        "ct": "Scan CT",
+        "mri": "MRI",
+        "xray": "Rontgen",
+        "ultrasound": "Ultrasound",
+        "nuclear": "Kedokteran Nuklir",
+        "mammography": "Mamografi"
+      }
+    },
+    "input": {
+      "title": "Temuan",
+      "patientInfo": "Informasi Pasien",
+      "patientName": "Nama Pasien",
+      "patientId": "ID Pasien",
+      "dob": "Tanggal Lahir",
+      "examDate": "Tanggal Pemeriksaan",
+      "referringPhysician": "Dokter Rujukan",
+      "technique": "Teknik",
+      "comparison": "Perbandingan",
+      "findings": "Temuan",
+      "impression": "Kesimpulan",
+      "macros": "Makro",
+      "voiceDictation": "Dikte Suara",
+      "startRecording": "Mulai Rekaman",
+      "stopRecording": "Hentikan Rekaman",
+      "listening": "Mendengarkan...",
+      "placeholder": "Masukkan temuan Anda atau gunakan dikte suara..."
+    },
+    "output": {
+      "title": "Laporan",
+      "preview": "Pratinjau",
+      "generate": "Hasilkan Laporan",
+      "copy": "Salin ke Papan Klip",
+      "download": "Unduh PDF",
+      "print": "Cetak",
+      "save": "Simpan Laporan"
+    }
+  },
+  "demo": {
+    "title": "Demo Interaktif",
+    "subtitle": "Coba RadStat dengan contoh kasus",
+    "selectCase": "Pilih Kasus",
+    "aiAnalysis": "Analisis AI",
+    "generatedReport": "Laporan yang Dihasilkan",
+    "tryIt": "Coba Kasus Ini"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "profile": {
+      "title": "Profil",
+      "name": "Nama Lengkap",
+      "email": "Alamat Email",
+      "username": "Nama Pengguna",
+      "hospital": "Rumah Sakit/Institusi",
+      "specialty": "Spesialisasi",
+      "license": "Nomor Lisensi",
+      "save": "Simpan Perubahan"
+    },
+    "security": {
+      "title": "Keamanan",
+      "currentPassword": "Kata Sandi Saat Ini",
+      "newPassword": "Kata Sandi Baru",
+      "confirmPassword": "Konfirmasi Kata Sandi",
+      "changePassword": "Ubah Kata Sandi",
+      "twoFactor": "Autentikasi Dua Faktor",
+      "twoFactorDesc": "Tambahkan lapisan keamanan ekstra",
+      "enable": "Aktifkan",
+      "disable": "Nonaktifkan"
+    },
+    "preferences": {
+      "title": "Preferensi",
+      "language": "Bahasa",
+      "theme": "Tema",
+      "notifications": "Notifikasi",
+      "emailNotifications": "Notifikasi Email",
+      "reportReady": "Laporan Siap",
+      "systemUpdates": "Pembaruan Sistem"
+    }
+  },
+  "admin": {
+    "title": "Panel Admin",
+    "dashboard": {
+      "title": "Dasbor",
+      "totalUsers": "Total Pengguna",
+      "totalReports": "Total Laporan",
+      "activeToday": "Aktif Hari Ini",
+      "systemStatus": "Status Sistem"
+    },
+    "users": {
+      "title": "Pengguna",
+      "search": "Cari pengguna...",
+      "name": "Nama",
+      "email": "Email",
+      "role": "Peran",
+      "status": "Status",
+      "actions": "Tindakan",
+      "edit": "Edit",
+      "delete": "Hapus",
+      "addUser": "Tambah Pengguna"
+    },
+    "reports": {
+      "title": "Riwayat Laporan",
+      "search": "Cari laporan...",
+      "date": "Tanggal",
+      "patient": "Pasien",
+      "type": "Tipe",
+      "radiologist": "Radiolog",
+      "status": "Status"
+    }
+  },
+  "common": {
+    "loading": "Memuat...",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "create": "Buat",
+    "search": "Cari",
+    "filter": "Filter",
+    "sort": "Urutkan",
+    "next": "Selanjutnya",
+    "previous": "Sebelumnya",
+    "submit": "Kirim",
+    "close": "Tutup",
+    "success": "Berhasil",
+    "error": "Kesalahan",
+    "warning": "Peringatan",
+    "info": "Info"
+  }
+}

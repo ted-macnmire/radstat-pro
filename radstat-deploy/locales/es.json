@@ -1,0 +1,200 @@
+: {
+  "nav": {
+    "home": "Inicio",
+    "app": "Generador de Informes",
+    "demo": "Demo",
+    "settings": "Configuración",
+    "admin": "Admin",
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "profile": "Perfil"
+  },
+  "landing": {
+    "hero": {
+      "title": "Informes de Radiología con IA",
+      "subtitle": "Genera informes de radiología profesionales en segundos con dictado asistido por IA y plantillas inteligentes",
+      "ctaPrimary": "Iniciar Prueba Gratuita",
+      "ctaSecondary": "Ver Demo"
+    },
+    "stats": {
+      "hospitals": "500+ Hospitales",
+      "reports": "2,5M+ Informes",
+      "accuracy": "99,2% Precisión",
+      "timeSaved": "75% Tiempo Ahorrado"
+    },
+    "features": {
+      "title": "Funciones Potentes",
+      "voice": {
+        "title": "Dictado por Voz",
+        "description": "El procesamiento del lenguaje natural convierte tu voz en informes estructurados al instante"
+      },
+      "templates": {
+        "title": "Plantillas Inteligentes",
+        "description": "Más de 20 plantillas profesionales para TC, RM, Rayos X, Ultrasonido y más"
+      },
+      "ai": {
+        "title": "Impulsado por IA",
+        "description": "Los algoritmos de aprendizaje automático garantizan informes consistentes y precisos"
+      }
+    },
+    "workflow": {
+      "title": "Cómo Funciona",
+      "step1": {
+        "title": "Seleccionar Plantilla",
+        "description": "Elige entre más de 20 plantillas de radiología especializadas"
+      },
+      "step2": {
+        "title": "Ingresar Hallazgos",
+        "description": "Usa dictado por voz o escribe tus observaciones"
+      },
+      "step3": {
+        "title": "Mejora con IA",
+        "description": "La IA estructura y formatea tu informe automáticamente"
+      },
+      "step4": {
+        "title": "Exportar Informe",
+        "description": "Descarga, copia o integra con tu sistema PACS"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Todos los derechos reservados.",
+      "privacy": "Privacidad",
+      "terms": "Términos de Servicio",
+      "contact": "Contacto"
+    }
+  },
+  "app": {
+    "title": "Generador de Informes",
+    "templates": {
+      "title": "Plantillas",
+      "search": "Buscar plantillas...",
+      "categories": {
+        "ct": "Escáneres TC",
+        "mri": "RM",
+        "xray": "Rayos X",
+        "ultrasound": "Ultrasonido",
+        "nuclear": "Medicina Nuclear",
+        "mammography": "Mamografía"
+      }
+    },
+    "input": {
+      "title": "Hallazgos",
+      "patientInfo": "Información del Paciente",
+      "patientName": "Nombre del Paciente",
+      "patientId": "ID del Paciente",
+      "dob": "Fecha de Nacimiento",
+      "examDate": "Fecha del Examen",
+      "referringPhysician": "Médico Remitente",
+      "technique": "Técnica",
+      "comparison": "Comparación",
+      "findings": "Hallazgos",
+      "impression": "Impresión",
+      "macros": "Macros",
+      "voiceDictation": "Dictado por Voz",
+      "startRecording": "Iniciar Grabación",
+      "stopRecording": "Detener Grabación",
+      "listening": "Escuchando...",
+      "placeholder": "Ingresa tus hallazgos o usa dictado por voz..."
+    },
+    "output": {
+      "title": "Informe",
+      "preview": "Vista Previa",
+      "generate": "Generar Informe",
+      "copy": "Copiar al Portapapeles",
+      "download": "Descargar PDF",
+      "print": "Imprimir",
+      "save": "Guardar Informe"
+    }
+  },
+  "demo": {
+    "title": "Demo Interactiva",
+    "subtitle": "Prueba RadStat con casos de ejemplo",
+    "selectCase": "Seleccionar un Caso",
+    "aiAnalysis": "Análisis de IA",
+    "generatedReport": "Informe Generado",
+    "tryIt": "Probar este Caso"
+  },
+  "settings": {
+    "title": "Configuración",
+    "profile": {
+      "title": "Perfil",
+      "name": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "username": "Nombre de Usuario",
+      "hospital": "Hospital/Institución",
+      "specialty": "Especialidad",
+      "license": "Número de Licencia",
+      "save": "Guardar Cambios"
+    },
+    "security": {
+      "title": "Seguridad",
+      "currentPassword": "Contraseña Actual",
+      "newPassword": "Nueva Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "changePassword": "Cambiar Contraseña",
+      "twoFactor": "Autenticación de Dos Factores",
+      "twoFactorDesc": "Añadir una capa extra de seguridad",
+      "enable": "Habilitar",
+      "disable": "Deshabilitar"
+    },
+    "preferences": {
+      "title": "Preferencias",
+      "language": "Idioma",
+      "theme": "Tema",
+      "notifications": "Notificaciones",
+      "emailNotifications": "Notificaciones por Correo",
+      "reportReady": "Informe Listo",
+      "systemUpdates": "Actualizaciones del Sistema"
+    }
+  },
+  "admin": {
+    "title": "Panel de Admin",
+    "dashboard": {
+      "title": "Panel",
+      "totalUsers": "Usuarios Totales",
+      "totalReports": "Informes Totales",
+      "activeToday": "Activos Hoy",
+      "systemStatus": "Estado del Sistema"
+    },
+    "users": {
+      "title": "Usuarios",
+      "search": "Buscar usuarios...",
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Rol",
+      "status": "Estado",
+      "actions": "Acciones",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "addUser": "Añadir Usuario"
+    },
+    "reports": {
+      "title": "Historial de Informes",
+      "search": "Buscar informes...",
+      "date": "Fecha",
+      "patient": "Paciente",
+      "type": "Tipo",
+      "radiologist": "Radiólogo",
+      "status": "Estado"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "close": "Cerrar",
+    "success": "Éxito",
+    "error": "Error",
+    "warning": "Advertencia",
+    "info": "Info"
+  }
+}

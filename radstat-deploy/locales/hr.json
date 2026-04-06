@@ -1,0 +1,200 @@
+: {
+  "nav": {
+    "home": "Početna",
+    "app": "Generator izvještaja",
+    "demo": "Demo",
+    "settings": "Postavke",
+    "admin": "Admin",
+    "login": "Prijava",
+    "logout": "Odjava",
+    "profile": "Profil"
+  },
+  "landing": {
+    "hero": {
+      "title": "Radiološko izvještavanje s umjetnom inteligencijom",
+      "subtitle": "Generirajte profesionalne radiološke izvještaje u sekundi s diktatom podržanim UI i pametnim predlošcima",
+      "ctaPrimary": "Započni besplatnu probu",
+      "ctaSecondary": "Pogledaj demo"
+    },
+    "stats": {
+      "hospitals": "500+ bolnica",
+      "reports": "2,5M+ izvještaja",
+      "accuracy": "99,2% točnost",
+      "timeSaved": "75% ušteda vremena"
+    },
+    "features": {
+      "title": "Moćne značajke",
+      "voice": {
+        "title": "Glasovna diktacija",
+        "description": "Obrada prirodnog jezika trenutno pretvara vaš govor u strukturirane izvještaje"
+      },
+      "templates": {
+        "title": "Pametni predlošci",
+        "description": "Više od 20 profesionalnih predložaka za CT, MRI, rendgen, ultrazvuk i više"
+      },
+      "ai": {
+        "title": "Pokreće UI",
+        "description": "Algoritmi strojnog učenja osiguravaju dosljedno, točno izvještavanje"
+      }
+    },
+    "workflow": {
+      "title": "Kako funkcionira",
+      "step1": {
+        "title": "Odaberi predložak",
+        "description": "Odaberite između više od 20 specijaliziranih radioloških predložaka"
+      },
+      "step2": {
+        "title": "Unesi nalaze",
+        "description": "Koristite glasovnu diktaciju ili upišite svoje opservacije"
+      },
+      "step3": {
+        "title": "UI poboljšanje",
+        "description": "UI automatski strukturira i formatira vaš izvještaj"
+      },
+      "step4": {
+        "title": "Izvezi izvještaj",
+        "description": "Preuzmite, kopirajte ili integrirajte s vašim PACS sustavom"
+      }
+    },
+    "footer": {
+      "copyright": "© 2024 RadStat Pro. Sva prava pridržana.",
+      "privacy": "Privatnost",
+      "terms": "Uvjeti korištenja",
+      "contact": "Kontakt"
+    }
+  },
+  "app": {
+    "title": "Generator izvještaja",
+    "templates": {
+      "title": "Predlošci",
+      "search": "Pretraži predloške...",
+      "categories": {
+        "ct": "CT snimci",
+        "mri": "MRI",
+        "xray": "Rendgen",
+        "ultrasound": "Ultrazvuk",
+        "nuclear": "Nuklearna medicina",
+        "mammography": "Mamografija"
+      }
+    },
+    "input": {
+      "title": "Nalazi",
+      "patientInfo": "Podaci o pacijentu",
+      "patientName": "Ime pacijenta",
+      "patientId": "ID pacijenta",
+      "dob": "Datum rođenja",
+      "examDate": "Datum pregleda",
+      "referringPhysician": "Liječnik uputitelj",
+      "technique": "Tehnika",
+      "comparison": "Usporedba",
+      "findings": "Nalazi",
+      "impression": "Zaključak",
+      "macros": "Makroi",
+      "voiceDictation": "Glasovna diktacija",
+      "startRecording": "Započni snimanje",
+      "stopRecording": "Zaustavi snimanje",
+      "listening": "Slušam...",
+      "placeholder": "Unesite svoje nalaze ili koristite glasovnu diktaciju..."
+    },
+    "output": {
+      "title": "Izvještaj",
+      "preview": "Pregled",
+      "generate": "Generiraj izvještaj",
+      "copy": "Kopiraj u međuspremnik",
+      "download": "Preuzmi PDF",
+      "print": "Ispiši",
+      "save": "Spremi izvještaj"
+    }
+  },
+  "demo": {
+    "title": "Interaktivni demo",
+    "subtitle": "Isprobajte RadStat s primjerima slučajeva",
+    "selectCase": "Odaberi slučaj",
+    "aiAnalysis": "UI analiza",
+    "generatedReport": "Generirani izvještaj",
+    "tryIt": "Isprobaj ovaj slučaj"
+  },
+  "settings": {
+    "title": "Postavke",
+    "profile": {
+      "title": "Profil",
+      "name": "Puno ime",
+      "email": "Email adresa",
+      "username": "Korisničko ime",
+      "hospital": "Bolnica/Institucija",
+      "specialty": "Specijalizacija",
+      "license": "Broj licence",
+      "save": "Spremi promjene"
+    },
+    "security": {
+      "title": "Sigurnost",
+      "currentPassword": "Trenutna lozinka",
+      "newPassword": "Nova lozinka",
+      "confirmPassword": "Potvrdi lozinku",
+      "changePassword": "Promijeni lozinku",
+      "twoFactor": "Dvofaktorska autentikacija",
+      "twoFactorDesc": "Dodaj dodatni sloj sigurnosti",
+      "enable": "Omogući",
+      "disable": "Onemogući"
+    },
+    "preferences": {
+      "title": "Preference",
+      "language": "Jezik",
+      "theme": "Tema",
+      "notifications": "Obavijesti",
+      "emailNotifications": "Email obavijesti",
+      "reportReady": "Izvještaj spreman",
+      "systemUpdates": "Ažuriranja sustava"
+    }
+  },
+  "admin": {
+    "title": "Admin ploča",
+    "dashboard": {
+      "title": "Nadzorna ploča",
+      "totalUsers": "Ukupno korisnika",
+      "totalReports": "Ukupno izvještaja",
+      "activeToday": "Aktivni danas",
+      "systemStatus": "Status sustava"
+    },
+    "users": {
+      "title": "Korisnici",
+      "search": "Pretraži korisnike...",
+      "name": "Ime",
+      "email": "Email",
+      "role": "Uloga",
+      "status": "Status",
+      "actions": "Akcije",
+      "edit": "Uredi",
+      "delete": "Izbriši",
+      "addUser": "Dodaj korisnika"
+    },
+    "reports": {
+      "title": "Povijest izvještaja",
+      "search": "Pretraži izvještaje...",
+      "date": "Datum",
+      "patient": "Pacijent",
+      "type": "Vrsta",
+      "radiologist": "Radiolog",
+      "status": "Status"
+    }
+  },
+  "common": {
+    "loading": "Učitavanje...",
+    "save": "Spremi",
+    "cancel": "Odustani",
+    "delete": "Izbriši",
+    "edit": "Uredi",
+    "create": "Kreiraj",
+    "search": "Pretraži",
+    "filter": "Filtriraj",
+    "sort": "Sortiraj",
+    "next": "Dalje",
+    "previous": "Natrag",
+    "submit": "Pošalji",
+    "close": "Zatvori",
+    "success": "Uspjeh",
+    "error": "Greška",
+    "warning": "Upozorenje",
+    "info": "Info"
+  }
+}
